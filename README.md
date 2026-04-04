@@ -3,7 +3,7 @@
 > **Does social media exposure drive credit card choice? A statistical deep-dive into 1,603 consumer observations**
 
 ![Tool](https://img.shields.io/badge/Tools-Excel%20%7C%20Statistical%20Analysis-217346?style=flat-square&logo=microsoftexcel)
-![Course](https://img.shields.io/badge/Course-MGMT%204030%20Business%20Research-blueviolet?style=flat-square)
+![Course](https://img.shields.io/badge/Course-Business%20Research-blueviolet?style=flat-square)
 ![Type](https://img.shields.io/badge/Type-Individual%20Project-blue?style=flat-square)
 
 ---
