@@ -103,4 +103,4 @@ Even though the hypothesis was rejected, the analysis surfaces actionable market
 
 ---
 
-*Submitted for MGMT 4030 – Business Research. Dataset: Credit Card consumer survey (1,603 observations).*
+*Submitted for Business Research Course. Dataset: Credit Card consumer survey (1,603 observations).*
